@@ -1,6 +1,6 @@
 cask "notchcove" do
-  version "0.1.10"
-  sha256 "b9e83974e147555540735c4cc38f47aae8c470b9cce3426af40d1a3ba493dbfe"
+  version "0.1.11"
+  sha256 "35a1982bf8262b95476e611104a082b2109b12c012653940d087b90ef2c0b649"
 
   url "https://github.com/amantibrewal310/NotchCove/releases/download/v#{version}/NotchCove-#{version}.zip"
   name "NotchCove"
